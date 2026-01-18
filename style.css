@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    background-image: url("images/background-2.jpg");
+    background-size: cover;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: white;
+    font-weight: bold;
+    
+}
+
+h1 {
+    color: goldenrod;
+}
+
+#message-el {
+    font-style: italic
+}
+
+button {
+    color: #016f32;
+    background: goldenrod;
+    width: 150px;
+    border: none;
+    margin: 6px auto;
+    padding: 6px 0px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+}
+
